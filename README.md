@@ -15,7 +15,7 @@ This repository (`SmartBarCOM`) holds the STM32 firmware. This README also docum
 | Area | What I did |
 | :-- | :-- |
 | **PCB** | Designed both board revisions (Rev 1 and Rev 2) in Autodesk Fusion, ordered them from JLCPCB, and soldered and wired the final assembly. |
-| **Enclosure** | Designed the 7-part interlocking MDF enclosure in SolidWorks, laser-cut it and assembled it. |
+| **Enclosure** | Co-designed the 7-part interlocking MDF enclosure in SolidWorks with Ana Valeria Guzmán Vázquez, then laser-cut and assembled it. |
 | **Linear axis** | Built the lead-screw axis (motor, coupling, screw, guides, H-bridge wiring). |
 | **Control** | Collected the PWM-vs-RPM data, identified the motor model and tuned the PID gains in MATLAB. |
 | **Firmware and app** | Contributed to the firmware and to the Bluetooth control app; the team shared this work. |
@@ -50,9 +50,9 @@ The cup travels on a single-motor lead screw. The v1 axis was a belt driven by t
 
 ### Enclosure
 
-Before modelling, I measured the axis and the heights of 8, 12 and 16 oz cups so the C-shaped side panels leave room for the cup. The sides cover the motor and the ends of the axis, so the only open path is the axis travel. The panels are cut from MDF sheet and joined with finger-joint tabs, plus white glue for strength. The enclosure is 60 × 35 × 40 cm.
+Before modelling, we measured the axis and the heights of 8, 12 and 16 oz cups so the C-shaped side panels leave room for the cup. The sides cover the motor and the ends of the axis, so the only open path is the axis travel. The panels are cut from MDF sheet and joined with finger-joint tabs, plus white glue for strength. The enclosure is 60 × 35 × 40 cm.
 
-The first cut had a small error in the underside holes for the dispensing tubes. I fixed it by opening them with a 15/64" drill bit to match the chosen tube.
+The first cut had a small error in the underside holes for the dispensing tubes. We fixed it by opening them with a 15/64" drill bit to match the chosen tube.
 
 | SolidWorks model | Laser-cut layout (rendered) | Assembled |
 | :---: | :---: | :---: |
